@@ -1,0 +1,27 @@
+# Директории сборки
+bin/
+obj/
+TestResults/
+
+# Файлы пользователей
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Файлы ReSharper
+_ReSharper*/
+*.csproj.user
+
+# VS Code
+.vscode/
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Логи
+*.log
+
+# Результаты тестов
+*.trx
